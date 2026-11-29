@@ -1,10 +1,10 @@
 {
   "packageName": "com.xuper.wiwyxuper",
-  "versionCode": 43823,
-  "versionName": "4.35.41",
+  "versionCode": 43830,
+  "versionName": "4.35.48",
   "minSdk": 22,
-  "url": "https://raw.githubusercontent.com/wiwyzho001-jpg/WiwyXuper-Mobile/main/releases/apkv5/43823/WiwyXuper.apk",
+  "url": "https://raw.githubusercontent.com/wiwyzho001-jpg/WiwyXuper-Mobile/main/releases/apkv5/43830/WiwyXuper.apk",
   "size": 68909275,
-  "sha256": "bcd6fc8722f6ffdb25ed448bfa6856b5a4eff706a144343d71ce4947f543dbd6",
-  "notes": "Mejora actualización de eventos deportivos: tarjetas por servidor en paralelo, refresco más ágil de WiwySport y cierre de eventos vencidos."
+  "sha256": "b375815317a69711128334d507ba01087016c12899f1c8a6c1188f2aed199388",
+  "notes": "APKv5 4.35.48: muestra el estado de los tres servidores con colores sólidos; el amarillo recorre el botón de izquierda a derecha durante la carga y el verde mantiene su pulsación. Conserva el estado listo durante las actualizaciones internas. Completa las categorías antes de marcar listo y espacia la precarga de RBTV para reducir respuestas HTTP 429. Las etiquetas de servidor en cada evento se mantienen."
 }
