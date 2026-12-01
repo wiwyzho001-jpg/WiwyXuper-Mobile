@@ -1,10 +1,10 @@
 {
   "packageName": "com.xuper.wiwyxuper",
-  "versionCode": 43831,
-  "versionName": "4.35.49",
+  "versionCode": 43845,
+  "versionName": "4.35.63",
   "minSdk": 22,
-  "url": "https://raw.githubusercontent.com/wiwyzho001-jpg/WiwyXuper-Mobile/main/releases/apkv5/43831/WiwyXuper.apk",
-  "size": 68909275,
-  "sha256": "92bb1d3daa9bc84af42c181dddd9374aed9ee393609b71c1724a8ae6a042fd0f",
-  "notes": "Precarga los catálogos de RBTV, WiwySport y LTScores al iniciar la aplicación. Renueva WiwySport y LTScores cada 2 minutos y recorre las categorías de RBTV cada 10 minutos, respetando sus pausas por límite de solicitudes. Actualiza las categorías en segundo plano mientras Android mantenga vivo el proceso y descarta eventos obsoletos según la duración del deporte."
+  "url": "https://raw.githubusercontent.com/wiwyzho001-jpg/WiwyXuper-Mobile/main/releases/apkv5/43845/WiwyXuper.apk",
+  "size": 68946211,
+  "sha256": "300d66d19d220a89c7252cdb3011f618065b78302e305df00f247a9798258d72",
+  "notes": "Mi Cuenta: Agradecemos tu apoyo queda como texto; QR a la izquierda del botón Apoyar con PayPal, con dimensiones nativas y navegación de foco corregida."
 }
