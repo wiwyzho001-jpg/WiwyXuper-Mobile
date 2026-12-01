@@ -1,10 +1,10 @@
 {
   "packageName": "com.xuper.wiwyxuper",
-  "versionCode": 43845,
-  "versionName": "4.35.63",
+  "versionCode": 43847,
+  "versionName": "4.35.65",
   "minSdk": 22,
-  "url": "https://raw.githubusercontent.com/wiwyzho001-jpg/WiwyXuper-Mobile/main/releases/apkv5/43845/WiwyXuper.apk",
-  "size": 68946211,
-  "sha256": "300d66d19d220a89c7252cdb3011f618065b78302e305df00f247a9798258d72",
-  "notes": "Mi Cuenta: Agradecemos tu apoyo queda como texto; QR a la izquierda del botón Apoyar con PayPal, con dimensiones nativas y navegación de foco corregida."
+  "url": "https://raw.githubusercontent.com/wiwyzho001-jpg/WiwyXuper-Mobile/main/releases/apkv5/43847/WiwyXuper.apk",
+  "size": 69000226,
+  "sha256": "a4c4dd178f4656de3433415e27a5556534d95053aa5c135408f92ff4398cb311",
+  "notes": "Iconos locales y unificados para los canales extra en la lista y el reproductor."
 }
