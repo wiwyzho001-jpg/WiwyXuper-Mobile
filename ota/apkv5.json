@@ -1,10 +1,10 @@
 {
   "packageName": "com.xuper.wiwyxuper",
-  "versionCode": 43847,
-  "versionName": "4.35.65",
+  "versionCode": 43848,
+  "versionName": "4.35.66",
   "minSdk": 22,
-  "url": "https://raw.githubusercontent.com/wiwyzho001-jpg/WiwyXuper-Mobile/main/releases/apkv5/43847/WiwyXuper.apk",
-  "size": 69000226,
-  "sha256": "a4c4dd178f4656de3433415e27a5556534d95053aa5c135408f92ff4398cb311",
-  "notes": "Iconos locales y unificados para los canales extra en la lista y el reproductor."
+  "url": "https://raw.githubusercontent.com/wiwyzho001-jpg/WiwyXuper-Mobile/main/releases/apkv5/43848/WiwyXuper.apk",
+  "size": 69997084,
+  "sha256": "9e3f8791972fb6c61d97f60d11a6732b8b86d417343b32ba3dc383fc6d3738b5",
+  "notes": "Actualiza los iconos transparentes de los 24 canales LT Score en listas y reproductor, mantiene sus favoritos y corrige reproducción y selección de resolución."
 }
