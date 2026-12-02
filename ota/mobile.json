@@ -1,10 +1,10 @@
 {
   "packageName": "com.xuper.wiwyxuper.mobile",
-  "versionCode": 43755,
-  "versionName": "6.5.92",
+  "versionCode": 43759,
+  "versionName": "6.5.96",
   "minSdk": 22,
-  "url": "https://raw.githubusercontent.com/wiwyzho001-jpg/WiwyXuper-Mobile/main/releases/43755/WiwyXuper-Movil.apk",
-  "size": 62586703,
-  "sha256": "e508b3ac8b342bac697e140d1c47efc50cd1c265036e9cb73e8dfa4bf61f9bc8",
-  "notes": "Precarga los catálogos de Astra y TV LOKURA dos segundos después de iniciar la aplicación para adelantar la preparación de canales extra."
+  "url": "https://raw.githubusercontent.com/wiwyzho001-jpg/WiwyXuper-Mobile/main/releases/43759/WiwyXuper-Movil.apk",
+  "size": 63670416,
+  "sha256": "3e6c647278e0537a0bc8a590150207495a2a8fd8e3258f081dfda231c595d04a",
+  "notes": "Incluye canales LT Score y eventos deportivos separados por servidor (RBTV, WiwySport y LT Score), con actualización de catálogos; añade el botón azul Apoyar con PayPal y el QR ampliado en el perfil."
 }
