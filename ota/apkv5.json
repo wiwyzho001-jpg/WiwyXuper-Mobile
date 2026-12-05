@@ -1,10 +1,10 @@
 {
   "packageName": "com.xuper.wiwyxuper",
-  "versionCode": 43848,
-  "versionName": "4.35.66",
+  "versionCode": 43915,
+  "versionName": "4.35.67",
   "minSdk": 22,
-  "url": "https://raw.githubusercontent.com/wiwyzho001-jpg/WiwyXuper-Mobile/main/releases/apkv5/43848/WiwyXuper.apk",
-  "size": 69997084,
-  "sha256": "9e3f8791972fb6c61d97f60d11a6732b8b86d417343b32ba3dc383fc6d3738b5",
-  "notes": "Actualiza los iconos transparentes de los 24 canales LT Score en listas y reproductor, mantiene sus favoritos y corrige reproducción y selección de resolución."
+  "url": "https://raw.githubusercontent.com/wiwyzho001-jpg/WiwyXuper-Mobile/main/releases/apkv5/43915/WiwyXuper.apk",
+  "size": 79813116,
+  "sha256": "eda396dc2cdbf8186fd1451ca99355916394ed191d1dceed6fa0cc2bb186be9b",
+  "notes": "Reduce el consumo de memoria al decodificar carátulas grandes. Conserva la caché y elimina YouTube."
 }
