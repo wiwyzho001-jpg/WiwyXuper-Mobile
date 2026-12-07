@@ -1,10 +1,10 @@
 {
   "packageName": "com.xuper.wiwyxuper",
-  "versionCode": 43915,
-  "versionName": "4.35.67",
+  "versionCode": 43916,
+  "versionName": "4.35.66",
   "minSdk": 22,
-  "url": "https://raw.githubusercontent.com/wiwyzho001-jpg/WiwyXuper-Mobile/main/releases/apkv5/43915/WiwyXuper.apk",
-  "size": 79813116,
-  "sha256": "eda396dc2cdbf8186fd1451ca99355916394ed191d1dceed6fa0cc2bb186be9b",
-  "notes": "Reduce el consumo de memoria al decodificar carátulas grandes. Conserva la caché y elimina YouTube."
+  "url": "https://raw.githubusercontent.com/wiwyzho001-jpg/WiwyXuper-Mobile/main/releases/apkv5/43916/WiwyXuper.apk",
+  "size": 79958556,
+  "sha256": "42472c9d326bb3ab642e222ba6346dbcb3b3e2350d67b737eb42464b22172f83",
+  "notes": "Basada en 43848 / 4.35.66; solo se aumentó el contador de versión para permitir la actualización."
 }
