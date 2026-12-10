@@ -1,10 +1,10 @@
 {
   "packageName": "com.xuper.wiwyxuper.mobile",
-  "versionCode": 43759,
-  "versionName": "6.5.96",
+  "versionCode": 43761,
+  "versionName": "6.5.98",
   "minSdk": 22,
-  "url": "https://raw.githubusercontent.com/wiwyzho001-jpg/WiwyXuper-Mobile/main/releases/43759/WiwyXuper-Movil.apk",
-  "size": 63670416,
-  "sha256": "3e6c647278e0537a0bc8a590150207495a2a8fd8e3258f081dfda231c595d04a",
-  "notes": "Incluye canales LT Score y eventos deportivos separados por servidor (RBTV, WiwySport y LT Score), con actualización de catálogos; añade el botón azul Apoyar con PayPal y el QR ampliado en el perfil."
+  "url": "https://raw.githubusercontent.com/wiwyzho001-jpg/WiwyXuper-Mobile/main/releases/43761/WiwyXuper-Movil.apk",
+  "size": 63678726,
+  "sha256": "000948ceff67113aeddef6c7152456ac0bcf2ed04f22c00d0bb48c1bf55ba9bd",
+  "notes": "Corrige video de canales TVPlus al retirar el límite 720p; conserva soporte de listas firmadas y ESPN Premium hasta 1080p."
 }
