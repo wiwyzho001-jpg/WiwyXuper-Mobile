@@ -1,10 +1,10 @@
 {
   "packageName": "com.xuper.wiwyxuper",
-  "versionCode": 43932,
-  "versionName": "4.35.81",
+  "versionCode": 43935,
+  "versionName": "4.35.84",
   "minSdk": 22,
-  "url": "https://raw.githubusercontent.com/wiwyzho001-jpg/WiwyXuper-Mobile/main/releases/apkv5/43932/WiwyXuper.apk",
-  "size": 79829736,
-  "sha256": "233df33b88fb0936e0bd986297c097f3224e6a22110932f61660935da1e86856",
-  "notes": "Base 43929 / 4.35.81; versión 43932 para actualizar. Conserva el resolvedor de listas firmadas de TV Plus."
+  "url": "https://raw.githubusercontent.com/wiwyzho001-jpg/WiwyXuper-Mobile/main/releases/apkv5/43935/WiwyXuper.apk",
+  "size": 75930181,
+  "sha256": "29041cb51d1e925b2b78021e81a378eebfb2a7f13f563bc00ceffca364a53ce7",
+  "notes": "Mejora la validación de rutas HLS de TV Plus para aceptar rutas anidadas del dominio autorizado. Los ESPN 1–6 de Cristal siguen pendientes por indisponibilidad DNS de la fuente la18hd.su."
 }
