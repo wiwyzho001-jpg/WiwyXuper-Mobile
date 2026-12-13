@@ -1,10 +1,10 @@
 {
   "packageName": "com.xuper.wiwyxuper",
-  "versionCode": 43935,
-  "versionName": "4.35.84",
+  "versionCode": 43938,
+  "versionName": "4.35.85",
   "minSdk": 22,
-  "url": "https://raw.githubusercontent.com/wiwyzho001-jpg/WiwyXuper-Mobile/main/releases/apkv5/43935/WiwyXuper.apk",
-  "size": 75930181,
-  "sha256": "29041cb51d1e925b2b78021e81a378eebfb2a7f13f563bc00ceffca364a53ce7",
-  "notes": "Mejora la validación de rutas HLS de TV Plus para aceptar rutas anidadas del dominio autorizado. Los ESPN 1–6 de Cristal siguen pendientes por indisponibilidad DNS de la fuente la18hd.su."
+  "url": "https://raw.githubusercontent.com/wiwyzho001-jpg/WiwyXuper-Mobile/main/releases/apkv5/43938/WiwyXuper.apk",
+  "size": 75901592,
+  "sha256": "a6cb9738e087f95c5d6b8998bdea5bf8265cdc5168d267647621235e99eba699",
+  "notes": "Agrega configuración remota de TLScore para actualizar versión de cliente, hosts y rutas compatibles sin recompilar. Conserva la última configuración válida y valores locales si el JSON no está disponible o no pasa validación."
 }
