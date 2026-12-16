@@ -1,10 +1,10 @@
 {
   "packageName": "com.xuper.wiwyxuper",
-  "versionCode": 43938,
-  "versionName": "4.35.85",
+  "versionCode": 43942,
+  "versionName": "4.35.89",
   "minSdk": 22,
-  "url": "https://raw.githubusercontent.com/wiwyzho001-jpg/WiwyXuper-Mobile/main/releases/apkv5/43938/WiwyXuper.apk",
-  "size": 75901592,
-  "sha256": "a6cb9738e087f95c5d6b8998bdea5bf8265cdc5168d267647621235e99eba699",
-  "notes": "Agrega configuración remota de TLScore para actualizar versión de cliente, hosts y rutas compatibles sin recompilar. Conserva la última configuración válida y valores locales si el JSON no está disponible o no pasa validación."
+  "url": "https://raw.githubusercontent.com/wiwyzho001-jpg/WiwyXuper-Mobile/main/releases/apkv5/43942/WiwyXuper.apk",
+  "size": 75683230,
+  "sha256": "569ca5f6cf074ee3f202e63e6e61acda0e101039fc3de80306146da4feabe51a",
+  "notes": "Retira los canales ESPN de TV Locura y conserva la lista completa de LTScores."
 }
