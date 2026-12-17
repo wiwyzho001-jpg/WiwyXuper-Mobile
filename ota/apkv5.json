@@ -1,10 +1,10 @@
 {
   "packageName": "com.xuper.wiwyxuper",
-  "versionCode": 43942,
-  "versionName": "4.35.89",
+  "versionCode": 43949,
+  "versionName": "4.35.96",
   "minSdk": 22,
-  "url": "https://raw.githubusercontent.com/wiwyzho001-jpg/WiwyXuper-Mobile/main/releases/apkv5/43942/WiwyXuper.apk",
-  "size": 75683230,
-  "sha256": "569ca5f6cf074ee3f202e63e6e61acda0e101039fc3de80306146da4feabe51a",
-  "notes": "Retira los canales ESPN de TV Locura y conserva la lista completa de LTScores."
+  "url": "https://raw.githubusercontent.com/wiwyzho001-jpg/WiwyXuper-Mobile/main/releases/apkv5/43949/WiwyXuper.apk",
+  "size": 75599977,
+  "sha256": "8c973a048c20761087a84694447bbe003ae0ad216cf320085b32c98cca4abc64",
+  "notes": "Limpieza de código inactivo de PrimeView y Cristal ESPN; conserva los servidores activos, eventos deportivos y reparación remota. Reduce el paquete aproximadamente 81 KiB."
 }
