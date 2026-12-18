@@ -1,10 +1,10 @@
 {
   "packageName": "com.xuper.wiwyxuper",
-  "versionCode": 43949,
-  "versionName": "4.35.96",
+  "versionCode": 43950,
+  "versionName": "4.35.84",
   "minSdk": 22,
-  "url": "https://raw.githubusercontent.com/wiwyzho001-jpg/WiwyXuper-Mobile/main/releases/apkv5/43949/WiwyXuper.apk",
-  "size": 75599977,
-  "sha256": "8c973a048c20761087a84694447bbe003ae0ad216cf320085b32c98cca4abc64",
-  "notes": "Limpieza de código inactivo de PrimeView y Cristal ESPN; conserva los servidores activos, eventos deportivos y reparación remota. Reduce el paquete aproximadamente 81 KiB."
+  "url": "https://raw.githubusercontent.com/wiwyzho001-jpg/WiwyXuper-Mobile/main/releases/apkv5/43950/WiwyXuper.apk",
+  "size": 75901592,
+  "sha256": "ad56dc79b68e73c8d4b15e20e2b14990e8479efb1ac5f87c39f2a7ff481a065b",
+  "notes": "WiwyXuper APKv5 4.35.84 (43950). Build de prueba publicada sin cambios funcionales frente a la 43937. TLScore TV puede seguir presentando fallos de reproducción; esa corrección queda pendiente."
 }
