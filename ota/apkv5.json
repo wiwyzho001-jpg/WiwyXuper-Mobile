@@ -1,10 +1,10 @@
 {
   "packageName": "com.xuper.wiwyxuper",
-  "versionCode": 43950,
+  "versionCode": 43962,
   "versionName": "4.35.84",
   "minSdk": 22,
-  "url": "https://raw.githubusercontent.com/wiwyzho001-jpg/WiwyXuper-Mobile/main/releases/apkv5/43950/WiwyXuper.apk",
-  "size": 75901592,
-  "sha256": "ad56dc79b68e73c8d4b15e20e2b14990e8479efb1ac5f87c39f2a7ff481a065b",
-  "notes": "WiwyXuper APKv5 4.35.84 (43950). Build de prueba publicada sin cambios funcionales frente a la 43937. TLScore TV puede seguir presentando fallos de reproducción; esa corrección queda pendiente."
+  "url": "https://raw.githubusercontent.com/wiwyzho001-jpg/WiwyXuper-Mobile/main/releases/apkv5/43962/WiwyXuper.apk",
+  "size": 75930240,
+  "sha256": "c7eeb5494b54ee34bef511b84d35bf003faf05ed1d2b07783421af1dca5e0204",
+  "notes": "APKv5 4.35.84 (43962). Mismo contenido funcional que 43961; incremento de versionCode para habilitar la actualización desde el feed GitHub."
 }
