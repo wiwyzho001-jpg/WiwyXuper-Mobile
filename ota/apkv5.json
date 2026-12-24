@@ -3,7 +3,7 @@
   "versionCode": 43971,
   "versionName": "4.35.84",
   "minSdk": 22,
-  "url": "https://github.com/wiwyzho001-jpg/WiwyXuper-Mobile/releases/download/apkv5-43971/WiwyXuper.apk",
+  "url": "https://raw.githubusercontent.com/wiwyzho001-jpg/WiwyXuper-Mobile/main/releases/apkv5/43971/WiwyXuper.apk",
   "size": 75930510,
   "sha256": "c708c1fe024bf2ab8be198ab7388ab3c8f6de9069cff0034c69c403eb379ecc3",
   "notes": "APKv5 4.35.84 (43971). Final sin log: apertura rápida aun cuando Android cierra el proceso, un solo foco en Destacados y carátulas/logos visibles primero."
