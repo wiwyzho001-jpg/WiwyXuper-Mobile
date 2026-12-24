@@ -1,0 +1,22 @@
+name: Mover OTA apkv5 43971
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  mover:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descargar asset y actualizar OTA
+        run: |
+          set -e
+          mkdir -p releases/apkv5/43971
+          curl -L --fail -o releases/apkv5/43971/WiwyXuper.apk https://github.com/wiwyzho001-jpg/WiwyXuper-Mobile/releases/download/apkv5-43971/WiwyXuper.apk
+          echo "c708c1fe024bf2ab8be198ab7388ab3c8f6de9069cff0034c69c403eb379ecc3  releases/apkv5/43971/WiwyXuper.apk" | sha256sum -c -
+          python3 -c "import json; p='ota/apkv5.json'; d=json.load(open(p)); d['url']='https://raw.githubusercontent.com/wiwyzho001-jpg/WiwyXuper-Mobile/main/releases/apkv5/43971/WiwyXuper.apk'; f=open(p,'w'); json.dump(d,f,ensure_ascii=False,indent=2); f.write(chr(10)); f.close()"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add releases/apkv5/43971/WiwyXuper.apk ota/apkv5.json
+          git commit -m "OTA apkv5 43971 en releases"
+          git push
