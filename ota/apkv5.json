@@ -1,10 +1,10 @@
 {
   "packageName": "com.xuper.wiwyxuper",
-  "versionCode": 43984,
+  "versionCode": 43992,
   "versionName": "4.35.84",
   "minSdk": 22,
-  "url": "https://raw.githubusercontent.com/wiwyzho001-jpg/WiwyXuper-Mobile/main/releases/apkv5/43984/WiwyXuper.apk",
-  "size": 75967418,
-  "sha256": "2c1be82841cbd99c56c94c9ca6871b354d0b7675c064eb51642ad44ff96c1e91",
-  "notes": "APKv5 4.35.84 (43984). Final sin log: rapidez aprobada y 17 canales retirados de TV."
+  "url": "https://raw.githubusercontent.com/wiwyzho001-jpg/WiwyXuper-Mobile/main/releases/apkv5/43992/WiwyXuper.apk",
+  "size": 75975610,
+  "sha256": "68dfedc2899776c00406dbaa72d3549e6e99a2e8c888d410e538fdba00ce18c2",
+  "notes": "APKv5 4.35.84 (43992). Final sin log: cache 304 con lista guardada, rapidez aprobada y 17 canales retirados de TV."
 }
